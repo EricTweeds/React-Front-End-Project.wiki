@@ -75,6 +75,8 @@ beforeEach(() => {
 ```
 ## Useful Functions
 
-Enzyme:
+[Enzyme](http://airbnb.io/enzyme/docs/api/)
 
 `shallow` - surface renders an element, does not fully render components called within element
+
+`mount` - renders the entire element and all of its children
