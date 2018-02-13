@@ -50,7 +50,7 @@ To check test coverage `npm test <path> -- --coverage`
 `describe`- defines a test suite, a series of tests all on the same function
 
 ```
-describe('function being tested', () => {
+describe('<function being tested>', () => {
   //tests go here
 });
 ```
