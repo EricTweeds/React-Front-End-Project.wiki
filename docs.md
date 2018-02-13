@@ -73,7 +73,7 @@ beforeEach(() => {
   };
 });
 ```
-##useful functions
+## Useful Functions
 
 Enzyme:
 
