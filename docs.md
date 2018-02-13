@@ -33,3 +33,43 @@ Each functional file should have a respective test file
 To run tests `npm test <path>` 
 
 To check test coverage `npm test <path> -- --coverage`
+
+```
+|  % Stmts | % Branch |  % Funcs |  % Lines |Uncovered Lines |
+|----------|----------|----------|----------|----------------|
+|      100 |      100 |      100 |      100 |          42, 56|
+```
+`Branch` - missing Branch refers to a potential outcome of the code not being tested, most likely an if statement
+
+`Funcs` - missing Funcs refers to a function that has not been tested
+
+`Uncovered Lines` - Lines in the file that are missing test cases
+
+## Test functions
+
+`describe`- defines a test suite, a series of tests all on the same function
+
+```
+describe('function being tested', () => {
+  //tests go here
+});
+```
+
+`it` - describes an individual test that covers a single functionality
+
+```
+it('should <expected functionality>', () => {
+  //test goes here
+});
+```
+
+`beforeEach` - anything inside here gets called before each individual test in a test suite is ran, useful for setting props
+
+```
+let props;
+beforeEach(() => {
+  props = {
+     data: 'data'
+  };
+});
+```
