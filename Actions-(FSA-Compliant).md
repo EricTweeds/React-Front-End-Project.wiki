@@ -1,5 +1,5 @@
 # Format
-`
+```
 {
   type: <CONTAINER_NAME>_<ACTION_TYPE>,
   meta: { authorization: true } (if required),
@@ -9,7 +9,7 @@
     data
   }
 } 
-`
+```
 
 
 
