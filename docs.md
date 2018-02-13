@@ -30,9 +30,9 @@ Each functional file should have a respective test file
 │    └── styles.css
 └── index.js
 ```
-To run tests `npm test <path>` 
+To run tests `npm test [path]` 
 
-To check test coverage `npm test <path> -- --coverage`
+To check test coverage `npm test [path] -- --coverage`
 
 ```
 |  % Stmts | % Branch |  % Funcs |  % Lines |Uncovered Lines |
@@ -80,3 +80,23 @@ beforeEach(() => {
 `shallow` - surface renders an element, does not fully render components called within element
 
 `mount` - renders the entire element and all of its children
+
+[Jest](https://facebook.github.io/jest/docs/en/api.html)
+
+A good method for checking if an element is rendered
+
+`expect(renderedComponent.find('<id/class/tag>').length).toEqual(1)`
+
+You can use a spy to check if an action is called
+
+```
+const spy = jest.spyOn(props, '<action>')
+//define renderedComponent
+renderedComponent.instance().<class function>();
+expect(spy).toHaveBeenCalled();
+```
+
+Check if the correct value was loaded in an element
+
+`expect(renderedComponent.find('<element>').at(0).contains(<value>)).toEqual(true);`
+
