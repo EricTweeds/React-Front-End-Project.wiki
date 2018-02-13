@@ -73,3 +73,8 @@ beforeEach(() => {
   };
 });
 ```
+##useful functions
+
+Enzyme:
+
+`shallow` - surface renders an element, does not fully render components called within element
