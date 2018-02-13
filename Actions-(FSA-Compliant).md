@@ -12,9 +12,4 @@
 ```
 
 
-
-
-
-
-
 [FSA Compliant](https://github.com/acdlite/flux-standard-action)
