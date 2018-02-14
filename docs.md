@@ -117,3 +117,8 @@ Check if the correct value was loaded in an element
 - Ask our translator for the translation and then enter it into `fr.json`
 
 - To quickly find untranslated messages search `""` in `fr.json` 
+
+- If strings do not update after being changed, delete from json and run `npm run extract-intl` again
+
+***
+
