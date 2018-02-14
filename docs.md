@@ -100,3 +100,20 @@ Check if the correct value was loaded in an element
 
 `expect(renderedComponent.find('<element>').at(0).contains(<value>)).toEqual(true);`
 
+
+***
+# Messages
+
+- To allow for multiple languages, all strings used on Compass must inserted using FormattedMessage from react-intl
+
+- The messages are saved in a file called `messages.js`
+
+- each message has an id based on its location and what it represents
+
+- there is also a default message which will be the message in English
+
+- `npm run extract-intl` will export the default message to `en.json` and an empty string to the id in `fr.json`
+
+- Ask our translator for the translation and then enter it into `fr.json`
+
+- To quickly find untranslated messages search `""` in `fr.json` 
