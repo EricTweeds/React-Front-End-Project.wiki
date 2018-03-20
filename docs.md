@@ -15,7 +15,23 @@
 [FSA Compliant](https://github.com/acdlite/flux-standard-action)
 
 ***
+# Alias
+Compass-web-app is set up with aliases for all top level files in `src/`
 
+**components**: `import Icon from '../../../components/Icons'` => `import Icon from 'components/Icons'`*
+
+**features**: `import Auth from '../../../features/Auth'` => `import Auth from 'features/Auth'` 
+
+**configs**: `import base from '../../../configs/base'` => `import base from 'configs/base'` 
+
+**helpers**: `import form from '../../../helpers/form'` => `import form from 'helpers/form'`
+
+**pages**: `import views from '../../../pages/views'` => `import views from 'pages/views'` 
+ 
+
+`*` only for top level components, does not work for components within other folders
+
+***
 
 # Tests
 Each functional file should have a respective test file
