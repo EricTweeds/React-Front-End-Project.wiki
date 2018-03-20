@@ -4,9 +4,7 @@ Clone repository to a local directory `git clone <ssh url>`
 
 run `npm install`
 
-If there is an error about Python version,
-
-run `npm install --python=python2.7`
+If there is an error about Python version, run `npm install --python=python2.7`
 
 run `npm start` and go to `localhost:8080` in your browser
 
