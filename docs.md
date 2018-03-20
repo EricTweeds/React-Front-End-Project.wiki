@@ -140,4 +140,41 @@ To change the language the locale must be sent in the header:
     })
   };
 ```
-# 
+
+structure sent from BE:
+```
+[
+ {
+  country: 'Canada',
+  country_abbrev: 'CA',
+  prov_states: [
+   {
+    prov_state: 'Alberta',
+    prov_state_abbrev: 'AB'
+   }, ...
+  ]
+ }, ...
+]
+```
+
+structure saved in Redux store:
+```
+{
+ CA: {
+  country: 'Canada',
+  divisions: {
+   AB: 'Alberta',
+   ...
+  }
+ },
+ US: {
+  country: 'United States of America',
+  divisions: {
+   AL: 'Alabama',
+   ...
+  }
+ }, ...
+}
+```
+
+  
