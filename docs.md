@@ -1,3 +1,32 @@
+# Building Application for the first time
+
+Clone repository to a local directory `git clone <ssh url>`
+
+run `npm install`
+
+If there is an error about Python version,
+
+run `npm install --python=python2.7`
+
+run `npm start` and go to `localhost:8080` in your browser
+
+**GC Login:**
+
+user: `info@bespokemetrics.com`
+
+password: `P@ssword1`
+
+**Sub Login:**
+
+user: `bobross@electricpaintings.com`
+
+password: `P@ssword1`
+
+**To register a new sub:**
+
+`localhost:8080/register` (ensure you're on the staging API)
+
+***
 # Action Format
 ```
 {
@@ -14,6 +43,22 @@
 
 [FSA Compliant](https://github.com/acdlite/flux-standard-action)
 
+***
+# ESLINT
+- style guide used in compass-web-app, [docs](https://eslint.org/), settings can be found in `.eslintrc.js` file (or `package.json` if that got updated)
+
+To test if the files follow ESLint guide: `npm run lint`
+
+if using Visual Studio Code the plugin, ESLint by Dirk Baeumer, works well.
+
+Also add the following to your `user settings` file
+```
+{
+    "editor.tabSize": 2,
+    "eslint.autoFixOnSave": true
+}
+```
+ 
 ***
 # Alias
 Compass-web-app is set up with aliases for all top level files in `src/`
