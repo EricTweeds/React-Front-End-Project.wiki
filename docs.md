@@ -219,6 +219,16 @@ structure sent from BE:
     prov_state_abbrev: 'AB'
    }, ...
   ]
+ },
+ {
+  country: 'United States of America',
+  country_abbrev: 'US',
+  prov_states: [
+   {
+    prov_state: 'Alabama',
+    prov_state_abbrev: 'AL'
+   }, ...
+  ]
  }, ...
 ]
 ```
