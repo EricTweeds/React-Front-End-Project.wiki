@@ -124,3 +124,20 @@ Check if the correct value was loaded in an element
 
 ***
 
+# Location Service
+`GET <url>/locations`
+
+or
+
+`GET <url>/locations/<country_abbrev>`
+
+To change the language the locale must be sent in the header:
+```
+  const options = {
+    method: 'GET',
+    headers: new Headers({
+      'Content-Language': locale
+    })
+  };
+```
+# 
