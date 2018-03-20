@@ -58,7 +58,14 @@ Also add the following to your `user settings` file
     "eslint.autoFixOnSave": true
 }
 ```
- 
+Add this comment before a line for it to be ignored by ESLint (check with supervisor first)
+
+`// eslint-disable-next-line react/display-name`
+
+## import order
+- imports must occur at the top of the page
+- order is: external packages, alias imports, from parent directory, from sibling directory, from same directory
+
 ***
 # Alias
 Compass-web-app is set up with aliases for all top level files in `src/`
@@ -93,9 +100,9 @@ Each functional file should have a respective test file
 ```
 To run tests `npm test [path]` 
 
-To check test coverage `npm test [path] -- --coverage`
-
 Also useful for debugging tests: `npm test -- --watch` will check status of tests on every save
+
+To check test coverage `npm test [path] -- --coverage`
 
 ```
 |  % Stmts | % Branch |  % Funcs |  % Lines |Uncovered Lines |
