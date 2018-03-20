@@ -34,6 +34,8 @@ To run tests `npm test [path]`
 
 To check test coverage `npm test [path] -- --coverage`
 
+Also useful for debugging tests: `npm test -- --watch` will check status of tests on every save
+
 ```
 |  % Stmts | % Branch |  % Funcs |  % Lines |Uncovered Lines |
 |----------|----------|----------|----------|----------------|
