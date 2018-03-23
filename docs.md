@@ -62,7 +62,14 @@ Add this comment before a line for it to be ignored by ESLint (check with superv
 
 ## import order
 - imports must occur at the top of the page
+- all imports must be used
 - order is: external packages, alias imports, from parent directory, from sibling directory, from same directory
+
+## Prettier
+- Include semi-colons at the end of lines
+- No useless whitespaces
+- blank line at the end of a file
+- the `eslint.autoFixOnSave` property on VSCode will automatically apply these rules on save
 
 ***
 # Alias
