@@ -213,7 +213,6 @@ Check if the correct value was loaded in an element
 - `calc` will equate different on IE if using a percentage
 - GridBox is partially supported, can only use: 
 
-
 ***
 
 # Location Service
