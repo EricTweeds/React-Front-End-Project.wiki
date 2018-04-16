@@ -126,7 +126,7 @@ To check test coverage `npm test [path] -- --coverage`
 
 ```
 describe('<function being tested>', () => {
-  //tests go here
+  /It functions go here
 });
 ```
 
@@ -194,6 +194,25 @@ Check if the correct value was loaded in an element
 - To quickly find untranslated messages search `""` in `fr.json` 
 
 - If strings do not update after being changed, delete from json and run `npm run extract-intl` again
+
+***
+# Cross Browser Support
+- Usefull reference: [CanIUse](https://caniuse.com/#) 
+
+## Browser to Support
+- Chrome
+- FireFox
+- Internet Explorer 11+ (if on linux need to use a virtual box)
+- Microsoft Edge (if on linux need to use a virtual box)
+- Safari
+
+## CSS Properties to Avoid
+- `font-weight` Use multiples of 100, anything else won't work on IE
+- Avoid using flex-box and html tables together
+- `position: sticky` does not work on IE
+- `calc` will equate different on IE if using a percentage
+- GridBox is partially supported, can only use: 
+
 
 ***
 
