@@ -175,6 +175,35 @@ Check if the correct value was loaded in an element
 
 `expect(renderedComponent.find('<element>').at(0).contains(<value>)).toEqual(true);`
 
+### Mocking an import
+- This is useful when the results of a test depend on an imported function that needs variables that are calculated outside the scope of the test. 
+- Must be executed at the top of the test file, immediatly after the import statements
+- example: mocking a redux-forms selector
+
+```
+jest.mock('redux-form/immutable', () => ({
+  formValueSelector: jest.fn(() => jest.fn((state, data) => state[data]))
+}));
+```
+
+mocks:
+
+```
+import { formValueSelector } from 'redux-form/immutable';
+```
+
+Make sure to unMock the function after the test:
+```
+  describe('test suite', () => {
+    afterAll(() => {
+      jest.unmock('redux-form/immutable');
+    });
+    it('should test') {
+      ...
+    }
+  }
+```
+* `afterAll()` is called after all the `it` functions are ran
 
 ***
 # Messages
@@ -211,8 +240,9 @@ Check if the correct value was loaded in an element
 - Avoid using flex-box and html tables together
 - `position: sticky` does not work on IE
 - `calc` will equate different on IE if using a percentage
-- GridBox is partially supported, can only use: 
+- GridBox is partially supported, can only use:
 
+![gridbox](./gridbox.png  "gridbox")
 
 ***
 
@@ -279,4 +309,8 @@ structure saved in Redux store:
 }
 ```
 
-  
+# Question Form
+Question layout is derived from the schema, which is sent by the back-end
+
+The values inputed are saved in objects in data based on the question name
+
